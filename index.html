@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="This is a course registration form where people can register for Full Stack Development course">
+    <meta name="keywords" content="form, reg form, registration form, full stack form">
+    <meta name="author" content="Pratibha">
+    <title>Course Reg. form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form action="" autocomplete="on" method="post">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+        <tr>
+          <td><label for="fname">First Name</label></td>
+          <td>
+            <input
+              type="text"
+              placeholder="Ex. Pratibha"
+              required
+              name="fname"
+              id="fname"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="sname">Surname</label></td>
+          <td>
+            <input
+              type="text"
+              placeholder="Ex. Jaiswal"
+              required
+              name="sname"
+              id="sname"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="mobnum">Mobile Number</label></td>
+          <td>
+            <input
+              type="tel"
+              placeholder="Ex. +91 72249 47821"
+              required
+              name="mobnum"
+              id="mobnum"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td>
+            <input
+              type="email"
+              placeholder="Ex. pratibhajaiswal2106@gmail.com"
+              required
+              name="email"
+              id="email"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="password">Password</label></td>
+          <td>
+            <input
+              type="password"
+              placeholder="min 8 characters"
+              name="password"
+              id="password"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="confpw">Confirm Password</label></td>
+          <td>
+            <input
+              type="password"
+              placeholder="min 8 characters"
+              requied
+              name="confpw"
+              id="confpw"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="DOB">Date of Birth</label></td>
+          <td>
+            <input
+              type="date"
+              placeholder="dd/mm/yyyy"
+              required
+              name="DOB"
+              id="DOB"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="age">Age</label></td>
+          <td>
+            <input
+              type="number"
+              min="18"
+              max="65"
+              placeholder="Ex.22"
+              required
+              name="age"
+              id="age"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="Gendre">Gendre</label></td>
+          <td>
+            <input type="radio" value="Male" name="Gendre" id="Gendre" /><label
+              for=""
+              >Male</label
+            >
+            <input
+              type="radio"
+              value="Female"
+              name="Gendre"
+              id="Gendre"
+            /><label for="">Female</label>
+            <input
+              type="radio"
+              value="Others"
+              name="Gendre"
+              id="Gendre"
+            /><label for="">Others</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="selc">Select Country</label></td>
+          <td>
+            <select name="selc" id="selc">
+              <option value="India">India</option>
+              <option value="Russia">Russia</option>
+              <option value="China">China</option>
+              <option value="USA" disabled>USA</option>
+              <option value="UAE">UAE</option>
+              <option value="Japan">Japan</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="upload">Upload Picture</label></td>
+          <td><input type="file" name="upload" id="upload" /></td>
+        </tr>
+        <br>
+        <tr>
+          <td><input type="reset" name="" id="" /></td>
+        </tr>
+      </table>
+</fieldset>
+
+<fieldset>
+    <legend>Course Details</legend>
+    <table>
+        <tr>
+          <td><label for="course">Select Course</label></td>
+          <td>
+            <select name="course" id="course">
+              <option value="Java Full Stack">Java Full Stack</option>
+              <option value="Python Full Stack">Python Full Stack</option>
+              <option value="MERN Stack">MERN Stack</option>
+              <option value="Python for Datascience">
+                Python for Datascience
+              </option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="mode">Delivery Mode</label></td>
+          <td>
+            <input type="radio" name="mode" id="mode" /><label for="Online"
+              >Online</label
+            >
+            <input type="radio" name="mode" id="mode" /><label for="Offline"
+              >Offline</label
+            >
+          </td>
+        </tr>
+        <br>
+        <tr>
+          <td><label for="comment">Comment</label></td>
+          <tr><td><textarea rows="4" cols="10" name="comment" id="comment"></textarea></td></tr>
+        </tr>
+      </table></fieldset>
+      <br>
+      <input type="submit" name="" id="" />
+    </form>
+  </body>
+</html>
